@@ -1,5 +1,5 @@
 # miniweb-avih
-Small, cross-platform HTTP server
+Small, cross-platform HTTP server 
 
 *This project is not maintained, and should not be considered secure.*
 
